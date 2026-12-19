@@ -71,7 +71,7 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
           type="button"
           onClick={() => {
             signOut();
-            void navigate({ to: "/" });
+            void navigate({ to: "/login" });
           }}
           className="flex w-full cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent/60 hover:text-foreground"
         >

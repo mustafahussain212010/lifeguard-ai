@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All saved data goes through the stores in `src/lib/data.ts` (browser localStorage, one set per account) and uploaded files through `src/lib/files.ts` (IndexedDB). Pages never touch storage directly, so a hosted database and file storage can replace these two files later.
+- Sign-in is a device-only demo in `src/lib/data.ts` (`signUp`, `signIn`, `signOut`, `useAccount`); signed-in pages live under `src/routes/_authenticated/`. Replace those functions when real accounts are added.
+- The assistant's only entry point is `askAssistant` in `src/lib/assistant.ts` (rule-based today). Swap its body for a model call; the chat screen must not change.
+- Business rules (warranty status, renewals, reminder state, month totals) are pure functions in `src/lib/logic.ts`, tested in `src/test/logic.test.ts`.

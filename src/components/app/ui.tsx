@@ -96,15 +96,13 @@ export function StatCard({
 }) {
   return (
     <div className="glass rise rounded-xl p-4 transition-transform duration-300 hover:-translate-y-0.5">
-      <div className="flex items-center justify-between gap-3">
-        <p className="truncate text-xs font-medium tracking-wide text-muted-foreground uppercase">
-          {label}
-        </p>
+      <div className="flex min-h-8 items-center justify-between gap-3">
+        <p className="min-w-0 text-xs leading-tight font-medium text-muted-foreground">{label}</p>
         <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg", TONES[tone])}>
           <Icon className="size-4" />
         </span>
       </div>
-      <p className="mt-3 truncate font-display text-2xl font-semibold">{value}</p>
+      <p className="mt-3 font-display text-lg font-semibold break-words sm:text-2xl">{value}</p>
       {hint ? <p className="mt-1 truncate text-xs text-muted-foreground">{hint}</p> : null}
     </div>
   );

@@ -102,7 +102,7 @@ function SettingsPage() {
           variant="outline"
           onClick={() => {
             signOut();
-            void navigate({ to: "/" });
+            void navigate({ to: "/login" });
           }}
         >
           <LogOut /> Log out
