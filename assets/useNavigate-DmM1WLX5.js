@@ -1,0 +1,1 @@
+import{D as e,w as t}from"./format-DODDGM5W.js";import{t as n}from"./useRouter-Cda12vHg.js";var r=e(t(),1);function i(e){let t=n();return r.useCallback(n=>t.navigate({...n,from:n.from??e?.from}),[e?.from,t])}export{i as t};

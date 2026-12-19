@@ -1,0 +1,1 @@
+import{S as e}from"./format-DODDGM5W.js";import{t}from"./auth-Br3H85lA.js";var n=e(),r=()=>(0,n.jsx)(t,{mode:`login`});export{r as component};
